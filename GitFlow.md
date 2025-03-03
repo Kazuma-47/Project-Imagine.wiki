@@ -15,4 +15,4 @@ When adding a new asset related to Art the branch should be created with the pre
 When a asset needs some modifcation a branch should be made with the prefix `artfix/`
 
 ## Branch procedures 
-When creating a branch never work in the main scenes of the project. To prevent merge conflicts make sure to work in a copy of the scene you want to work in. And before making a pull request make sure to update the branch from main and make sure all the files are in the correct folder.
+When creating a branch never work in the main scenes of the project. To prevent merge conflicts make sure to work in a copy of the scene you want to work in. Before making a pull request make sure to update the branch from main and make sure all the files are in the correct folder.
